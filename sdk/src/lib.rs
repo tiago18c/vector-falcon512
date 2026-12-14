@@ -16,7 +16,7 @@ use vector_signer::{signed, SignError, VectorSigner};
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-falcon512");
-declare_id!("Fa1con512JSkR6QYzxz7Sm3GVs6ETLwoSyexMSrMcHMb");
+declare_id!("BaBGKiGZxNxfSfeRTFHyYWh15m11bqEj4Dj6eRhhFqfU");
 
 /// Length of the wire public key.
 pub const PUBLIC_KEY_LEN: usize = FALCON_512_PUBKEY_LEN;
