@@ -7,7 +7,7 @@ A [Vector](https://github.com/blueshift-gg/vector) account controlled by a [Falc
 
 | | |
 |---|---|
-| Program ID | `Fa1con512JSkR6QYzxz7Sm3GVs6ETLwoSyexMSrMcHMb` |
+| Program ID | `9XQgDaPMvn4CES2eRPKBggufz9jX5UARYwCoB87dHDzH` |
 | Identity | 1,024 bytes: the 897-byte public key, prepared |
 | Signature | 666 bytes: the compressed form, zero-padded |
 | The key signs | `"vector:" \|\| message` |
