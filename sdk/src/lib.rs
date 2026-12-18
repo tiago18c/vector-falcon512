@@ -16,7 +16,7 @@ use {solana_address::Address, vector_signer::SignError};
 
 #[cfg(feature = "idl")]
 codama::codama_program!(name = "vector-falcon512");
-declare_id!("Fa1con512JSkR6QYzxz7Sm3GVs6ETLwoSyexMSrMcHMb");
+declare_id!("9XQgDaPMvn4CES2eRPKBggufz9jX5UARYwCoB87dHDzH");
 
 /// Length of the wire public key.
 pub const PUBLIC_KEY_LEN: usize = FALCON_512_PUBKEY_LEN;
