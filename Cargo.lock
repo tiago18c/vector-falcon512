@@ -3368,7 +3368,7 @@ dependencies = [
 [[package]]
 name = "vector-interface"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/tiago18c/vector?rev=cceb5c9c8d098910b6b02261e0afbc27a0e36561#cceb5c9c8d098910b6b02261e0afbc27a0e36561"
+source = "git+https://github.com/tiago18c/vector?rev=425008e740ddf865b1968be13f95a043e1e9db8e#425008e740ddf865b1968be13f95a043e1e9db8e"
 dependencies = [
  "pinocchio",
  "solana-address 2.9.1",
@@ -3377,7 +3377,7 @@ dependencies = [
 [[package]]
 name = "vector-signer"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/tiago18c/vector?rev=cceb5c9c8d098910b6b02261e0afbc27a0e36561#cceb5c9c8d098910b6b02261e0afbc27a0e36561"
+source = "git+https://github.com/tiago18c/vector?rev=425008e740ddf865b1968be13f95a043e1e9db8e#425008e740ddf865b1968be13f95a043e1e9db8e"
 dependencies = [
  "pinocchio",
  "sha2 0.10.9",
@@ -3392,7 +3392,7 @@ dependencies = [
 [[package]]
 name = "vector-testing"
 version = "0.2.0-rc.1"
-source = "git+https://github.com/tiago18c/vector?rev=cceb5c9c8d098910b6b02261e0afbc27a0e36561#cceb5c9c8d098910b6b02261e0afbc27a0e36561"
+source = "git+https://github.com/tiago18c/vector?rev=425008e740ddf865b1968be13f95a043e1e9db8e#425008e740ddf865b1968be13f95a043e1e9db8e"
 dependencies = [
  "mollusk-svm",
  "mollusk-svm-programs-token",
